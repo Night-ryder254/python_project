@@ -1,0 +1,1 @@
+myFruitList = ["apple"]

@@ -1,0 +1,54 @@
+{
+    "trial": {
+        "pin": 0,
+        "balance": {
+            "KSh": 14000,
+            "USD": 0
+        },
+        "transactions": []
+    },
+    "nigel": {
+        "pin": 2156,
+        "balance": {
+            "KSh": 49990000.0,
+            "USD": 4997700.0
+        },
+        "transactions": [
+            {
+                "type": "Withdrawal",
+                "currency": "KSh",
+                "amount": -10000.0,
+                "date": "2025-10-21 16:48:15"
+            },
+            {
+                "type": "Withdrawal",
+                "currency": "USD",
+                "amount": -2300.0,
+                "date": "2025-10-21 16:48:55"
+            }
+        ]
+    },
+    "stacy": {
+        "pin": 2222,
+        "balance": {
+            "KSh": 300000,
+            "USD": 5000
+        },
+        "transactions": []
+    },
+    "bradley": {
+        "pin": 2222,
+        "balance": {
+            "KSh": 80000.0,
+            "USD": 4000.0
+        },
+        "transactions": [
+            {
+                "type": "Withdrawal",
+                "currency": "KSh",
+                "amount": -20000.0,
+                "date": "2025-10-21 16:53:01"
+            }
+        ]
+    }
+}
